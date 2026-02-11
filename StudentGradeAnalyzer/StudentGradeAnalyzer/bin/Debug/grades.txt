@@ -1,0 +1,7 @@
+' Format: Nama,Nilai
+Budi,85
+Siti,92
+Andi,67
+Rina,78
+Joko,55
+Maya,95

@@ -1,0 +1,11 @@
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.xml
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.vbproj.AssemblyReference.cache
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.Resources.resources
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.vbproj.GenerateResource.cache
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.vbproj.CoreCompileInputs.cache
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.xml
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
